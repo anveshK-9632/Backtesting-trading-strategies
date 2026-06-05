@@ -2,6 +2,19 @@
 
 A comprehensive backtesting platform for quantitative trading strategies with an interactive Streamlit interface. Test and compare multiple trading strategies on any stock with customizable parameters.
 
+## 🎥 Demo
+
+
+
+https://github.com/user-attachments/assets/87874ad4-36eb-446f-8e62-cff3f890a845
+
+
+
+
+
+
+
+
 ## 🎯 Features
 
 - **4 Powerful Trading Strategies**:
