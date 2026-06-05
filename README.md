@@ -24,9 +24,17 @@ A comprehensive backtesting platform for quantitative trading strategies with an
   - Exposure Time
   - Complete trade history
 
-## 🚀 Quick Start
+## Required Modules
 
-### Prerequisites
+- math
+- pandas
+- backtesting
+- yfinance
+- warnings
+- streamlit
+- plotly
+- datetime
 
-```bash
-Python 3.8 or higher
+
+## 🚀 How to Run
+streamlit run interface.py
